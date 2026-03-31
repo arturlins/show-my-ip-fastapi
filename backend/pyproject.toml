@@ -1,0 +1,9 @@
+[project]
+name = "show-my-ip-backend"
+version = "0.1.0"
+description = "FastAPI backend for Show My IP"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.115",
+    "httpx>=0.28",
+]

@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build
+frontend/dist/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# env
+.env*
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# typescript
+*.tsbuildinfo
